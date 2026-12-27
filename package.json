@@ -1,0 +1,14 @@
+{
+  "name": "rn-offline-outbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo: a persistent offline mutation outbox for React Native, with a framework-free core",
+  "type": "module",
+  "main": "src/outbox.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node demo/cli.js"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
